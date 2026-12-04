@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="zad7/zad7.vcxproj" Id="c75127d8-bf9d-4a59-9b50-00973daf8a89" />
+</Solution>
